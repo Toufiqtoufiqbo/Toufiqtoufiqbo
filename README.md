@@ -1,79 +1,78 @@
 # Toufik
 
-**Threat Intelligence · Security Engineering · Arabic/RTL Engineering**
+**Cybersecurity Engineering · Security Tooling · AI & Network Security**
 
-I build and improve practical security software, focusing on reliable event processing, threat-intelligence integrations, defensive data handling, and Arabic-first user experiences.
+I work on practical security software and security assurance, with a focus on reliable systems, defensive engineering, automated testing, and auditable security workflows.
 
 [GitHub](https://github.com/Toufiqtoufiqbo) · [العربية](README_AR.md)
 
 ---
 
+## Current technical focus
+
+- **Security engineering:** application hardening, authentication boundaries, safe data handling, and dependable event-processing pipelines.
+- **Automated security testing:** reproducible evaluation, evidence-backed findings, benchmark integrity, and regression testing.
+- **Host and network security:** process-aware network policies, eBPF-based enforcement, and safe policy lifecycle design.
+- **AI security tooling:** observability, audit trails, and safeguards around AI-assisted and autonomous workflows.
+- **Threat intelligence:** STIX 2.1, OpenCTI integrations, and resilient feed processing.
+
+## Selected engineering work
+
+### [ARTEX v5 — independent security-testing fork](https://github.com/Toufiqtoufiqbo/artex-v5-observability)
+
+An independent derivative of ARTEX focused on making autonomous security testing more observable, testable, and reproducible.
+
+Work in this repository includes:
+- Execution telemetry, diagnostics, and task-level evidence.
+- Security-boundary hardening and safer authentication/session handling.
+- Benchmark provenance checks and clearer evaluation semantics.
+- Regression tests, validation reports, and release engineering.
+
+This is an independent derivative, not the upstream ARTEX project.
+
+### [NexWarden — host and network security](https://github.com/NexKernelSecurity/NexWarden)
+
+Upstream contributions currently under review:
+- [PR #44](https://github.com/NexKernelSecurity/NexWarden/pull/44) — correct protocol-overlap analysis in policy linting.
+- [PR #43](https://github.com/NexKernelSecurity/NexWarden/pull/43) — harden log-filter parsing against panic and resource-exhaustion inputs.
+- [PR #42](https://github.com/NexKernelSecurity/NexWarden/pull/42) — fix policy generation when `--since-days 0` is used.
+- [PR #41](https://github.com/NexKernelSecurity/NexWarden/pull/41) — Arabic translation of the Concepts documentation.
+
+These pull requests are open; they are not presented as merged contributions.
+
 ## Selected open-source contributions
 
-### [SafeDep / Gryph — live-log polling fix](https://github.com/safedep/gryph/pull/94)
+### [SafeDep / Gryph — deterministic live-log polling](https://github.com/safedep/gryph/pull/94)
 **Merged**
 
-Fixed a live-log polling bug that could skip events because SQLite compared timestamp strings with inconsistent UTC offsets.
+Fixed event-skipping and ordering issues caused by inconsistent timestamp offsets in SQLite. The change normalizes timestamps to UTC, uses a compound `(timestamp, event_id)` cursor, and adds regression and integration tests.
 
-- Normalized stored timestamps and query cursors to UTC.
-- Added a compound `(timestamp, event_id)` cursor to avoid skipped or repeated events across equal timestamps and filtered batches.
-- Made timestamp tie ordering deterministic.
-- Added regression and SQLite integration tests.
-
-Validation reported for the change: `go test ./tui/... ./storage/...`, `go vet`, and `go build` passed.
-
-### [AiSOC — Fusion event durability](https://github.com/beenuar/AiSOC/pull/1482) · [landed via #1491](https://github.com/beenuar/AiSOC/pull/1491)
+### [AiSOC — Fusion event durability](https://github.com/beenuar/AiSOC/pull/1482) · [carried into main via #1491](https://github.com/beenuar/AiSOC/pull/1491)
 **Landed in main**
 
-Improved reliability in the Fusion event pipeline:
-
-- Commit Kafka offsets only after durable processing or successful dead-letter-queue capture.
-- Add tenant-scoped uniqueness for alert deduplication.
-- Improve bounded retries, cache-failure handling, and dead-letter-queue safeguards.
-
-The original PR was closed after a fork-permission issue prevented maintainers from rebasing it. The maintainer confirmed that the contribution was carried into `main` through [PR #1491](https://github.com/beenuar/AiSOC/pull/1491), with authorship and attribution retained. The focused validation reported in the original PR included **126 passing tests**.
+Improved event-pipeline reliability through safer Kafka offset commits, tenant-scoped alert deduplication, bounded retries, and dead-letter-queue safeguards. The original contribution's focused validation reported 126 passing tests.
 
 ### [KasperskyLab / threat-intelligence — OpenCTI feed hardening](https://github.com/KasperskyLab/threat-intelligence/pull/4)
 **Open pull request**
 
-Made malformed `threat_score=` records non-fatal to feed synchronization:
-
-- Skip malformed records instead of aborting the sync.
-- Log sanitized warnings without exposing raw untrusted record content.
-- Neutralize control characters and bound logged fields to reduce log-injection risk.
-- Add **9 regression tests**.
-
-### Arabic localization and RTL engineering — [Open WebUI PR #28387](https://github.com/open-webui/open-webui/pull/28387)
-
-Prepared a broad Arabic-support patch covering RTL layout, Arabic localization, Arabic-aware search normalization, Arabic text-to-speech, and Hijri calendar support. The work included Arabic normalization tests and localization-integrity checks.
-
-**Status:** The pull request was closed by repository automation because it did not meet the project's submission requirements (target branch, linked issue/discussion, and CLA text). It was not merged.
+Makes malformed `threat_score=` records non-fatal to feed synchronization, sanitizes warning fields, and adds 9 regression tests. The pull request remains open.
 
 ---
-
-## Technical focus
-
-- **Threat intelligence:** STIX 2.1, OpenCTI feeds and connectors, `pycti`.
-- **Security engineering:** event-pipeline reliability, defensive input handling, sanitized logging, regression testing.
-- **Backend and data systems:** Python, Go, Kafka, PostgreSQL, SQLite.
-- **Arabic and RTL:** localization catalogs, bidirectional layouts, Arabic text normalization, search and retrieval.
 
 ## Toolbox
 
-`Python` · `Go` · `STIX 2.1` · `OpenCTI` · `pycti` · `Kafka` · `PostgreSQL` · `SQLite` · `pytest` · `Git` · `GitHub Actions` · `TypeScript` · `Svelte` · `i18n` · `RTL` · `Linux`
+`Python` · `Go` · `Rust` · `STIX 2.1` · `OpenCTI` · `Kafka` · `PostgreSQL` · `SQLite` · `eBPF` · `pytest` · `GitHub Actions` · `TypeScript` · `Linux` · `RTL/i18n`
 
-## How I work
+## Engineering principles
 
-**Root cause first. Evidence over claims. Tests for regressions.**
+**Root cause first. Evidence over claims. Safe defaults. Regression tests.**
 
-I aim to make changes that are reviewable, maintainable, and explicit about both what was verified and what remains unverified.
+I aim to make changes that are reviewable and reproducible, and to distinguish clearly between what has been tested, what CI has verified, and what remains unverified.
 
 ## Collaboration
 
-Interested in CTFs, security research, threat intelligence, and open-source engineering.
-
-Open an issue or discussion on one of my repositories to get in touch.
+Interested in security research, CTFs, threat intelligence, and open-source security engineering.
 
 ---
 
-*Building reliable software at the intersection of security, systems, and language.*
+*Building dependable security software across applications, systems, and networks.*
