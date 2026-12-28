@@ -38,7 +38,6 @@ currently: building ARTEX v5 observability + contributing upstream
 
 [![Contribution snake](https://gitshine.com/card/Toufiqtoufiqbo?layout=snake&theme=tokyonight)](https://gitshine.com/stats/Toufiqtoufiqbo)
 
-<img src="https://raw.githubusercontent.com/Toufiqtoufiqbo/Toufiqtoufiqbo/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </div>
 
@@ -129,7 +128,6 @@ flowchart LR
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Toufiqtoufiqbo&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00E5A0&line=00E5A0&point=ffffff&area=true&custom_title=Contribution%20Activity" alt="Activity graph" />
 
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" />
 
 </div>
 
