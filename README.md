@@ -1,71 +1,114 @@
 <div align="center">
 
-# Toufik · x64-ptt
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b2a,100:00e5a0&height=220&section=header&text=TOUFIK&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=x64-ptt%20%C2%B7%20Cybersecurity%20Engineering&descAlignY=58&descSize=20&animation=fadeIn" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=00E5A0&center=true&vCenter=true&width=720&lines=Cybersecurity+Engineering;Security+Tooling+%26+AI+Security;Threat+Intelligence+%C2%B7+STIX+2.1+%2F+OpenCTI;Root+cause+first.+Evidence+over+claims." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2400&pause=800&color=00E5A0&center=true&vCenter=true&width=820&lines=I+build+security+software+that+can+prove+itself;Autonomous+pentesting+%C2%B7+observability+%C2%B7+evidence;Threat+Intelligence+%C2%B7+STIX+2.1+%2F+OpenCTI;eBPF+network+defense+%C2%B7+AI+security+tooling;Root+cause+first.+Evidence+over+claims." alt="Typing SVG" />
 
-**Algeria 🇩🇿 · Security engineering · Defensive tooling · Auditable workflows**
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/Toufiqtoufiqbo?style=for-the-badge&logo=github&color=00E5A0&labelColor=0d1117)](https://github.com/Toufiqtoufiqbo?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Toufiqtoufiqbo&style=for-the-badge&color=00E5A0&label=PROFILE+VIEWS)](https://github.com/Toufiqtoufiqbo)
-[![Arabic README](https://img.shields.io/badge/اقرأ_بالعربية-README_AR-00E5A0?style=for-the-badge&labelColor=0d1117)](README_AR.md)
+[![Followers](https://img.shields.io/github/followers/Toufiqtoufiqbo?style=for-the-badge&logo=github&color=00E5A0&labelColor=0d1117)](https://github.com/Toufiqtoufiqbo?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Toufiqtoufiqbo?style=for-the-badge&logo=github&color=00E5A0&labelColor=0d1117)](https://github.com/Toufiqtoufiqbo?tab=repositories)
+[![Views](https://komarev.com/ghpvc/?username=Toufiqtoufiqbo&style=for-the-badge&color=00E5A0&label=PROFILE+VIEWS)](https://github.com/Toufiqtoufiqbo)
+[![Arabic](https://img.shields.io/badge/العربية-README_AR-00E5A0?style=for-the-badge&labelColor=0d1117)](README_AR.md)
+
+**🇩🇿 Algeria · Security Engineering · Defensive Tooling · Auditable AI Workflows**
 
 </div>
 
 ---
 
-I build practical security software: systems that are **observable, testable, and reproducible**. My work focuses on security assurance, automated testing, host/network defense, and safeguards around AI-assisted workflows.
+## ⚡ Whoami
+
+```yaml
+name: Toufik (x64-ptt)
+based_in: Algeria
+focus:
+  - security engineering & hardening
+  - autonomous security testing (observable, reproducible)
+  - threat intelligence: STIX 2.1 / OpenCTI
+  - host & network defense with eBPF
+  - safeguards + audit trails for AI agents
+principles: [root-cause-first, evidence-over-claims, safe-defaults, regression-tests]
+currently: building ARTEX v5 observability + contributing upstream
+```
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+[![Contribution snake](https://gitshine.com/card/Toufiqtoufiqbo?layout=snake&theme=tokyonight)](https://gitshine.com/stats/Toufiqtoufiqbo)
+
+<img src="https://raw.githubusercontent.com/Toufiqtoufiqbo/Toufiqtoufiqbo/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
+</div>
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Toufiqtoufiqbo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+
+</div>
+
+## 🛠️ Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,go,rust,ts,linux,bash,docker,git,githubactions,postgres,sqlite,kafka&theme=dark&perline=6" alt="Tech stack" />
+
+<br/><br/>
+
+![STIX 2.1](https://img.shields.io/badge/STIX_2.1-0d1117?style=for-the-badge&logoColor=00E5A0)
+![OpenCTI](https://img.shields.io/badge/OpenCTI-0d1117?style=for-the-badge&logoColor=00E5A0)
+![eBPF](https://img.shields.io/badge/eBPF-0d1117?style=for-the-badge&logoColor=00E5A0)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-0d1117?style=for-the-badge&logoColor=00E5A0)
+![pytest](https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=00E5A0)
+![RTL i18n](https://img.shields.io/badge/Arabic_RTL_i18n-0d1117?style=for-the-badge&logoColor=00E5A0)
+
+</div>
+
+## 🚀 Featured Operations
+
+<div align="center">
+
+<a href="https://github.com/Toufiqtoufiqbo/artex-v5-observability">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Toufiqtoufiqbo&repo=artex-v5-observability&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9" alt="ARTEX v5" />
+</a>
+<a href="https://github.com/NexKernelSecurity/NexWarden">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NexKernelSecurity&repo=NexWarden&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9" alt="NexWarden" />
+</a>
+
+</div>
+
+| Operation | Mission | Status |
+|---|---|---|
+| **[ARTEX v5 — Observability](https://github.com/Toufiqtoufiqbo/artex-v5-observability)** | Autonomous pentest platform (Go): execution telemetry, intent/finding dedup, benchmark diagnostics | ⭐ Active |
+| **[NexWarden](https://github.com/NexKernelSecurity/NexWarden)** | Process-aware network defense for Linux & OT, powered by eBPF | PRs #41–#44 open |
+| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ Landed in main |
+| **[Gryph](https://github.com/safedep/gryph)** | Security layer for AI coding agents | ✅ Merged PR #94 |
+| **[Kaspersky Threat Intelligence](https://github.com/KasperskyLab/threat-intelligence)** | OpenCTI feed hardening, malformed-record resilience | PR #4 open |
+
+<details>
+<summary><b>🔍 Deep dive: current technical focus</b></summary>
+
+- **Security engineering:** application hardening, authentication boundaries, safe data handling, dependable event pipelines.
+- **Automated security testing:** reproducible evaluation, evidence-backed findings, benchmark integrity, regression testing.
+- **Host & network security:** process-aware policies, eBPF enforcement, safe policy lifecycle design.
+- **AI security tooling:** observability, audit trails, safeguards around autonomous workflows.
+- **Threat intelligence:** STIX 2.1, OpenCTI integrations, resilient feed processing.
 
 ```mermaid
 flowchart LR
-    A[Threat Intel<br/>STIX 2.1 · OpenCTI] --> B[Detection & Triage<br/>AI-assisted, auditable]
+    A[Threat Intel<br/>STIX 2.1 · OpenCTI] --> B[Detection & Triage<br/>AI-assisted · auditable]
     B --> C[Hardening<br/>auth boundaries · safe defaults]
     C --> D[Evidence<br/>telemetry · regression tests]
     D --> A
 ```
 
-## 🛠️ Toolbox
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00E5A0)
-![Go](https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00E5A0)
-![Rust](https://img.shields.io/badge/Rust-0d1117?style=for-the-badge&logo=rust&logoColor=00E5A0)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00E5A0)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00E5A0)
-![eBPF](https://img.shields.io/badge/eBPF-0d1117?style=for-the-badge&logo=ebpf&logoColor=00E5A0)
-![Kafka](https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=00E5A0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00E5A0)
-![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=00E5A0)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=00E5A0)
-
-`STIX 2.1` · `OpenCTI` · `MITRE ATT&CK` · `pytest` · `RTL/i18n (Arabic)`
-
-</div>
-
-## 🚀 Selected work
-
-| Project | What it is | Highlights |
-|---|---|---|
-| **[ARTEX v5 — Observability](https://github.com/Toufiqtoufiqbo/artex-v5-observability)** ⭐3 | Autonomous pentest platform fork (Go) | Execution telemetry, intent/finding dedup, benchmark diagnostics, security-boundary hardening |
-| **[NexWarden](https://github.com/NexKernelSecurity/NexWarden)** | Process-aware network defense for Linux & OT, powered by eBPF | PRs #41–#44: policy-lint correctness, parser hardening, Arabic docs |
-| **[AiSOC](https://github.com/beenuar/AiSOC)** | Open-source AI Security Operations Center | Event-pipeline durability landed in main: safer Kafka offsets, tenant-scoped dedup, DLQ safeguards |
-| **[Gryph](https://github.com/safedep/gryph)** | Security layer for AI coding agents | **Merged:** deterministic live-log polling, UTC timestamp normalization, compound cursor |
-| **[Kaspersky Threat Intelligence](https://github.com/KasperskyLab/threat-intelligence)** | OpenCTI feed integration | Open PR: malformed-record resilience + 9 regression tests |
-
-<details>
-<summary><b>🔍 Current technical focus</b> (click to expand)</summary>
-
-- **Security engineering:** application hardening, authentication boundaries, safe data handling, dependable event pipelines.
-- **Automated security testing:** reproducible evaluation, evidence-backed findings, benchmark integrity, regression testing.
-- **Host & network security:** process-aware network policies, eBPF enforcement, safe policy lifecycle.
-- **AI security tooling:** observability, audit trails, safeguards around autonomous workflows.
-- **Threat intelligence:** STIX 2.1, OpenCTI integrations, resilient feed processing.
-
 </details>
 
 <details>
-<summary><b>🧭 Engineering principles</b> (click to expand)</summary>
+<summary><b>🧭 Engineering principles</b></summary>
 
 1. **Root cause first** — fix the mechanism, not the symptom.
 2. **Evidence over claims** — if it isn't tested and reproducible, it isn't done.
@@ -75,16 +118,26 @@ flowchart LR
 
 </details>
 
-## 📊 GitHub stats
+## 📊 Telemetry
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Toufiqtoufiqbo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Toufiqtoufiqbo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Toufiqtoufiqbo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Toufiqtoufiqbo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Toufiqtoufiqbo&theme=tokyonight&hide_border=true&background=0d1117&ring=00E5A0&fire=00E5A0&currStreakLabel=00E5A0" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Toufiqtoufiqbo&theme=tokyonight&hide_border=true&background=0d1117&ring=00E5A0&fire=00E5A0&currStreakLabel=00E5A0&sideLabels=c9d1d9&dates=8b949e" alt="Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Toufiqtoufiqbo&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00E5A0&line=00E5A0&point=ffffff" alt="Activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Toufiqtoufiqbo&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00E5A0&line=00E5A0&point=ffffff&area=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" />
+
+</div>
+
+## 💬 Random Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 
 </div>
 
@@ -95,5 +148,7 @@ flowchart LR
 **Open to collaboration on security tooling, threat intelligence, and AI-safety engineering.**
 
 *Root cause first. Evidence over claims. Safe defaults.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5a0,50:003b2a,100:0d1117&height=120&section=footer&animation=fadeIn" alt="footer" />
 
 </div>
