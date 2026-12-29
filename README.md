@@ -87,11 +87,28 @@ currently: ARTEX v5 hardened in 6 merged batches + upstream security contributio
 | **[Gryph](https://github.com/safedep/gryph)** | Security layer for AI coding agents | ✅ Merged PR #94 |
 | **[Kaspersky Threat Intelligence](https://github.com/KasperskyLab/threat-intelligence)** | OpenCTI feed hardening, malformed-record resilience | PR #4 open |
 
-## 🏅 Recent achievements
+## 🏅 Achievements
 
-- **[AiSOC PR #2686](https://github.com/beenuar/AiSOC/pull/2686) — merged into main** (Dec 2026): found and fixed a silent data-loss bug in the JumpCloud connector — `fetch_alerts` never followed the `X-Search_after` cursor, dropping every event past the first 200 per poll. Proven with a failing test first; the maintainer carried the fix into main under my authorship with changelog credit, plus a credited CrowdSec test fix.
-- **ARTEX v5 hardening, 6 batches merged** (Dec 2026): deep audit of my own pentest platform (full git-history secret scan — clean), then owner isolation, secret masking, MCP host-execution gating, per-task session isolation, JWT revocation, backup/restore with integrity checks, GHCR release path, and a human approval queue for LLM platform tools. Every batch CI-green before merge.
-- **[Gryph PR #94](https://github.com/safedep/gryph/pull/94) — merged**: security layer for AI coding agents.
+**38 merged pull requests** and counting — upstream contributions plus my own platform, every fix proven with a regression test first.
+
+### Upstream, merged
+
+- **[AiSOC #2686](https://github.com/beenuar/AiSOC/pull/2686)** — JumpCloud connector silently dropped every event past the first 200 per poll (`fetch_alerts` never followed the `X-Search_after` cursor). Found it, proved it with a failing test, maintainer carried the fix into main under my authorship with changelog credit, plus a credited CrowdSec test fix.
+- **[AiSOC #1804](https://github.com/beenuar/AiSOC/pull/1804)** — detection flagging AI agents that read credential files, and corrected two false catalogue claims.
+- **[Gryph #94](https://github.com/safedep/gryph/pull/94)** — prevented skipped events in live log polling for the AI-coding-agent security layer.
+
+### ARTEX v5 — my platform, built in the open
+
+- **6 hardening batches merged** (Dec 2026): full git-history secret scan (clean), owner isolation, secret masking, MCP host-execution gating, per-task session isolation, JWT revocation, backup/restore with integrity checks, GHCR release path, human approval queue for LLM platform tools. Every batch CI-green before merge.
+- **Level 2 multi-user build**: users + roles (admin/operator/viewer), append-only audit trail, per-user ownership across tasks, findings, traffic, chat, diagnostics and tokens, HttpOnly session cookies with no token in JS.
+- **Detection oracles**: Log4Shell-style JNDI canary and LDAP-injection oracles with benchmark diagnostics.
+- **Phases 2.0–2.3**: cross-platform stability, security-boundary assurance, real-LLM evaluation in an isolated synthetic lab, provenance-gated benchmark artifacts.
+- **v0.1.0 release**: product Docker image, fork-based compose, quality CI gate (staticcheck/errcheck).
+
+### In flight
+
+- **[NexWarden](https://github.com/NexKernelSecurity/NexWarden) PRs #41–#44 open** — eBPF network defense: Arabic Concepts translation, policy-generate window fix, fuzz-crash hardening of `log.level` parsing, ICMP overlap policy fix.
+- **[Kaspersky Threat Intelligence PR #4 open](https://github.com/KasperskyLab/threat-intelligence/pull/4)** — OpenCTI feed skips malformed `threat_score` records instead of failing the whole import.
 
 <details>
 <summary><b>🔍 Deep dive: current technical focus</b></summary>
