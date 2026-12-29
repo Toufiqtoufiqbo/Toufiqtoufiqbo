@@ -29,7 +29,7 @@ focus:
   - host & network defense with eBPF
   - safeguards + audit trails for AI agents
 principles: [root-cause-first, evidence-over-claims, safe-defaults, regression-tests]
-currently: building ARTEX v5 observability + contributing upstream
+currently: ARTEX v5 hardened in 6 merged batches + upstream security contributions
 ```
 
 ## 🐍 Contribution Snake
@@ -81,11 +81,17 @@ currently: building ARTEX v5 observability + contributing upstream
 
 | Operation | Mission | Status |
 |---|---|---|
-| **[ARTEX v5 — Observability](https://github.com/Toufiqtoufiqbo/artex-v5-observability)** | Autonomous pentest platform (Go): execution telemetry, intent/finding dedup, benchmark diagnostics | ⭐ Active |
+| **[ARTEX v5 — Observability](https://github.com/Toufiqtoufiqbo/artex-v5-observability)** | Autonomous pentest platform (Go), hardened end to end: owner isolation, human approval queue for LLM tools, backup/restore, GHCR releases | ⭐ Active · 6 hardening batches merged |
 | **[NexWarden](https://github.com/NexKernelSecurity/NexWarden)** | Process-aware network defense for Linux & OT, powered by eBPF | PRs #41–#44 open |
-| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ Landed in main |
+| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ [PR #2686 merged](https://github.com/beenuar/AiSOC/pull/2686) |
 | **[Gryph](https://github.com/safedep/gryph)** | Security layer for AI coding agents | ✅ Merged PR #94 |
 | **[Kaspersky Threat Intelligence](https://github.com/KasperskyLab/threat-intelligence)** | OpenCTI feed hardening, malformed-record resilience | PR #4 open |
+
+## 🏅 Recent achievements
+
+- **[AiSOC PR #2686](https://github.com/beenuar/AiSOC/pull/2686) — merged into main** (Dec 2026): found and fixed a silent data-loss bug in the JumpCloud connector — `fetch_alerts` never followed the `X-Search_after` cursor, dropping every event past the first 200 per poll. Proven with a failing test first; the maintainer carried the fix into main under my authorship with changelog credit, plus a credited CrowdSec test fix.
+- **ARTEX v5 hardening, 6 batches merged** (Dec 2026): deep audit of my own pentest platform (full git-history secret scan — clean), then owner isolation, secret masking, MCP host-execution gating, per-task session isolation, JWT revocation, backup/restore with integrity checks, GHCR release path, and a human approval queue for LLM platform tools. Every batch CI-green before merge.
+- **[Gryph PR #94](https://github.com/safedep/gryph/pull/94) — merged**: security layer for AI coding agents.
 
 <details>
 <summary><b>🔍 Deep dive: current technical focus</b></summary>
