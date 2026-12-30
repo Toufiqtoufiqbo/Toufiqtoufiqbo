@@ -29,7 +29,7 @@ focus:
   - host & network defense with eBPF
   - safeguards + audit trails for AI agents
 principles: [root-cause-first, evidence-over-claims, safe-defaults, regression-tests]
-currently: LayerTrace public launch (V0.4.0 Stage 0+1) · ARTEX v5 hardened in 6 merged batches · AiSOC regular contributor
+currently: ARTEX v5 hardened in 6 merged batches + upstream security contributions
 ```
 
 ## 🐍 Contribution Snake
@@ -73,18 +73,19 @@ currently: LayerTrace public launch (V0.4.0 Stage 0+1) · ARTEX v5 hardened in 6
 <a href="https://github.com/Toufiqtoufiqbo/artex-v5-observability">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Toufiqtoufiqbo&repo=artex-v5-observability&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9" alt="ARTEX v5" />
 </a>
-<a href="https://github.com/Toufiqtoufiqbo/layertrace">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Toufiqtoufiqbo&repo=layertrace&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9" alt="LayerTrace" />
+<a href="https://github.com/NexKernelSecurity/NexWarden">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NexKernelSecurity&repo=NexWarden&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00E5A0&icon_color=00E5A0&text_color=c9d1d9" alt="NexWarden" />
 </a>
 
 </div>
 
 | Operation | Mission | Status |
 |---|---|---|
-| **[LayerTrace](https://github.com/Toufiqtoufiqbo/layertrace)** | Static digital-forensics engine in Rust: evidence graph, binary similarity, deterministic detection core. No execution, no network | 🚀 Public · V0.4.0 Stage 0+1 |
 | **[ARTEX v5 — Observability](https://github.com/Toufiqtoufiqbo/artex-v5-observability)** | Autonomous pentest platform (Go), hardened end to end: owner isolation, human approval queue for LLM tools, backup/restore, GHCR releases | ⭐ Active · 6 hardening batches merged |
 | **[NexWarden](https://github.com/NexKernelSecurity/NexWarden)** | Process-aware network defense for Linux & OT, powered by eBPF | PRs #41–#44 open |
-| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ [PR #2686 merged](https://github.com/beenuar/AiSOC/pull/2686) |
+| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ 3 contributions merged: [#1491](https://github.com/beenuar/AiSOC/pull/1491), [#1804](https://github.com/beenuar/AiSOC/pull/1804), [#2686](https://github.com/beenuar/AiSOC/pull/2686) |
+| **[Gryph](https://github.com/safedep/gryph)** | Security layer for AI coding agents | ✅ Merged PR #94 |
+| **[Kaspersky Threat Intelligence](https://github.com/KasperskyLab/threat-intelligence)** | OpenCTI feed hardening, malformed-record resilience | PR #4 open |
 
 ## 🏅 Achievements
 
@@ -94,6 +95,7 @@ currently: LayerTrace public launch (V0.4.0 Stage 0+1) · ARTEX v5 hardened in 6
 
 - **[AiSOC #2686](https://github.com/beenuar/AiSOC/pull/2686)** — JumpCloud connector silently dropped every event past the first 200 per poll (`fetch_alerts` never followed the `X-Search_after` cursor). Found it, proved it with a failing test, maintainer carried the fix into main under my authorship with changelog credit, plus a credited CrowdSec test fix.
 - **[AiSOC #1804](https://github.com/beenuar/AiSOC/pull/1804)** — detection flagging AI agents that read credential files, and corrected two false catalogue claims.
+- **[AiSOC #1491](https://github.com/beenuar/AiSOC/pull/1491)** — durable Fusion alert delivery: bounded Kafka retries with backoff, offsets committed only after durable persistence or DLQ capture, and tenant-scoped dedup enforced at the database level (my #1482, carried into main by the maintainer).
 - **[Gryph #94](https://github.com/safedep/gryph/pull/94)** — prevented skipped events in live log polling for the AI-coding-agent security layer.
 
 ### ARTEX v5 — my platform, built in the open
@@ -107,6 +109,7 @@ currently: LayerTrace public launch (V0.4.0 Stage 0+1) · ARTEX v5 hardened in 6
 ### In flight
 
 - **[NexWarden](https://github.com/NexKernelSecurity/NexWarden) PRs #41–#44 open** — eBPF network defense: Arabic Concepts translation, policy-generate window fix, fuzz-crash hardening of `log.level` parsing, ICMP overlap policy fix.
+- **[Kaspersky Threat Intelligence PR #4 open](https://github.com/KasperskyLab/threat-intelligence/pull/4)** — OpenCTI feed skips malformed `threat_score` records instead of failing the whole import.
 
 <details>
 <summary><b>🔍 Deep dive: current technical focus</b></summary>
@@ -171,3 +174,4 @@ flowchart LR
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5a0,50:003b2a,100:0d1117&height=120&section=footer&animation=fadeIn" alt="footer" />
 
 </div>
+
