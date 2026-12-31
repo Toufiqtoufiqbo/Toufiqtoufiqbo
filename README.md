@@ -83,16 +83,18 @@ currently: ARTEX v5 hardened in 6 merged batches + upstream security contributio
 |---|---|---|
 | **[ARTEX v5 — Observability](https://github.com/Toufiqtoufiqbo/artex-v5-observability)** | Autonomous pentest platform (Go), hardened end to end: owner isolation, human approval queue for LLM tools, backup/restore, GHCR releases | ⭐ Active · 6 hardening batches merged |
 | **[NexWarden](https://github.com/NexKernelSecurity/NexWarden)** | Process-aware network defense for Linux & OT, powered by eBPF | PRs #41–#44 open |
-| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ 3 contributions merged: [#1491](https://github.com/beenuar/AiSOC/pull/1491), [#1804](https://github.com/beenuar/AiSOC/pull/1804), [#2686](https://github.com/beenuar/AiSOC/pull/2686) |
+| **[AiSOC](https://github.com/beenuar/AiSOC)** | AI Security Operations Center: alert fusion, LLM triage, MITRE ATT&CK | ✅ 5 contributions merged: [#1491](https://github.com/beenuar/AiSOC/pull/1491), [#1804](https://github.com/beenuar/AiSOC/pull/1804), [#2686](https://github.com/beenuar/AiSOC/pull/2686), [#2746](https://github.com/beenuar/AiSOC/pull/2746), [#2752](https://github.com/beenuar/AiSOC/pull/2752) |
 | **[Gryph](https://github.com/safedep/gryph)** | Security layer for AI coding agents | ✅ Merged PR #94 |
 | **[Kaspersky Threat Intelligence](https://github.com/KasperskyLab/threat-intelligence)** | OpenCTI feed hardening, malformed-record resilience | PR #4 open |
 
 ## 🏅 Achievements
 
-**38 merged pull requests** and counting — upstream contributions plus my own platform, every fix proven with a regression test first.
+**40 merged pull requests** and counting — upstream contributions plus my own platform, every fix proven with a regression test first.
 
 ### Upstream, merged
 
+- **[AiSOC #2752](https://github.com/beenuar/AiSOC/pull/2752)** — Snyk connector read a single `limit=100` page and ignored the `starting_after` cursor, silently losing every issue past the first 100 per poll. Proved it with a failing test first (100 of 237 returned), then fixed the cursor pagination; the maintainer carried the fix unchanged into the v25.3.0 release ([#2754](https://github.com/beenuar/AiSOC/pull/2754)) with changelog credit.
+- **[AiSOC #2746](https://github.com/beenuar/AiSOC/pull/2746)** — ServiceNow connector fetched one 100-incident page and never followed `sysparm_offset`, silently dropping the rest of the poll window. Failing test first, 18 tests green; the maintainer carried my commits unchanged into [#2748](https://github.com/beenuar/AiSOC/pull/2748), adding page sorting so mid-poll updates cannot be skipped.
 - **[AiSOC #2686](https://github.com/beenuar/AiSOC/pull/2686)** — JumpCloud connector silently dropped every event past the first 200 per poll (`fetch_alerts` never followed the `X-Search_after` cursor). Found it, proved it with a failing test, maintainer carried the fix into main under my authorship with changelog credit, plus a credited CrowdSec test fix.
 - **[AiSOC #1804](https://github.com/beenuar/AiSOC/pull/1804)** — detection flagging AI agents that read credential files, and corrected two false catalogue claims.
 - **[AiSOC #1491](https://github.com/beenuar/AiSOC/pull/1491)** — durable Fusion alert delivery: bounded Kafka retries with backoff, offsets committed only after durable persistence or DLQ capture, and tenant-scoped dedup enforced at the database level (my #1482, carried into main by the maintainer).
