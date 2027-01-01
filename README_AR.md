@@ -56,7 +56,7 @@
 
 تحسين موثوقية معالجة الأحداث عبر تثبيت إزاحات Kafka بعد المعالجة الدائمة، ومنع تكرار التنبيهات على مستوى المستأجر، وتحسين إعادة المحاولة وضوابط قائمة الرسائل المعزولة. أظهرت نتائج الاختبارات المركزة المعلنة للمساهمة الأصلية نجاح 126 اختباراً.
 
-**خمس مساهمات مدمجة في AiSOC حتى الآن:** [#1491](https://github.com/beenuar/AiSOC/pull/1491)، [#1804](https://github.com/beenuar/AiSOC/pull/1804)، [#2686](https://github.com/beenuar/AiSOC/pull/2686)، [#2746](https://github.com/beenuar/AiSOC/pull/2746)، [#2752](https://github.com/beenuar/AiSOC/pull/2752).
+**سبع مساهمات مدمجة في AiSOC حتى الآن:** [#1491](https://github.com/beenuar/AiSOC/pull/1491)، [#1804](https://github.com/beenuar/AiSOC/pull/1804)، [#2686](https://github.com/beenuar/AiSOC/pull/2686)، [#2746](https://github.com/beenuar/AiSOC/pull/2746)، [#2752](https://github.com/beenuar/AiSOC/pull/2752)، [#2757](https://github.com/beenuar/AiSOC/pull/2757)، [#2759](https://github.com/beenuar/AiSOC/pull/2759).
 
 ### [AiSOC — إصلاح تصفح موصل ServiceNow](https://github.com/beenuar/AiSOC/pull/2746) · [أُدرجت المساهمة في main عبر #2748](https://github.com/beenuar/AiSOC/pull/2748)
 **تم الدمج**
@@ -67,6 +67,16 @@
 **تم الدمج**
 
 كان الموصل يقرأ صفحة واحدة بحد 100 ويتجاهل مؤشر `starting_after`، فيفقد بصمت كل قضية بعد أول 100 في كل دورة استطلاع. أثبتُّ المشكلة باختبار فاشل أولاً (رجعت 100 من 237)، ثم أصلحت التصفح بالمؤشر؛ حمل المشرف الإصلاح كما هو إلى إصدار v25.3.0 مع ذكر اسمي في سجل التغييرات.
+
+### [AiSOC — إصلاح تصفح موصل Jira](https://github.com/beenuar/AiSOC/pull/2757) · [أُدرجت المساهمة في main عبر #2762](https://github.com/beenuar/AiSOC/pull/2762)
+**تم الدمج**
+
+كان الموصل يقرأ صفحة واحدة بحد `maxResults=100` ولا يتابع مؤشر `nextPageToken` أبداً، فيسقط بصمت بقية نافذة الاستطلاع. أثبتُّ المشكلة باختبار فاشل أولاً (رجعت 100 من 237)، ثم أصلحت التصفح بالمؤشر حتى نهاية النافذة؛ حمل المشرف الإصلاح إلى main مع بقاء اسمي على المساهمة.
+
+### [AiSOC — إصلاح تصفح موصل Cloudflare](https://github.com/beenuar/AiSOC/pull/2759) · [أُدرجت المساهمة في main عبر #2762](https://github.com/beenuar/AiSOC/pull/2762)
+**تم الدمج**
+
+كان موصل سجل تدقيق Cloudflare يقرأ صفحة واحدة بحد `per_page=100` ويتوقف، فيفقد بصمت كل إدخال بعد أول 100 في كل دورة استطلاع. أثبتُّ المشكلة باختبار فاشل أولاً (رجعت 100 من 237)، ثم تابعت الصفحات حتى نهاية النافذة؛ حمل المشرف الإصلاح إلى main مع بقاء اسمي على المساهمة.
 
 
 
