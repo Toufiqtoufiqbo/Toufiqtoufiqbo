@@ -56,7 +56,7 @@
 
 تحسين موثوقية معالجة الأحداث عبر تثبيت إزاحات Kafka بعد المعالجة الدائمة، ومنع تكرار التنبيهات على مستوى المستأجر، وتحسين إعادة المحاولة وضوابط قائمة الرسائل المعزولة. أظهرت نتائج الاختبارات المركزة المعلنة للمساهمة الأصلية نجاح 126 اختباراً.
 
-**سبع مساهمات مدمجة في AiSOC حتى الآن:** [#1491](https://github.com/beenuar/AiSOC/pull/1491)، [#1804](https://github.com/beenuar/AiSOC/pull/1804)، [#2686](https://github.com/beenuar/AiSOC/pull/2686)، [#2746](https://github.com/beenuar/AiSOC/pull/2746)، [#2752](https://github.com/beenuar/AiSOC/pull/2752)، [#2757](https://github.com/beenuar/AiSOC/pull/2757)، [#2759](https://github.com/beenuar/AiSOC/pull/2759).
+**ثماني مساهمات مدمجة في AiSOC حتى الآن:** [#1491](https://github.com/beenuar/AiSOC/pull/1491)، [#1804](https://github.com/beenuar/AiSOC/pull/1804)، [#2686](https://github.com/beenuar/AiSOC/pull/2686)، [#2746](https://github.com/beenuar/AiSOC/pull/2746)، [#2752](https://github.com/beenuar/AiSOC/pull/2752)، [#2757](https://github.com/beenuar/AiSOC/pull/2757)، [#2759](https://github.com/beenuar/AiSOC/pull/2759)، [#2777](https://github.com/beenuar/AiSOC/pull/2777).
 
 ### [AiSOC — إصلاح تصفح موصل ServiceNow](https://github.com/beenuar/AiSOC/pull/2746) · [أُدرجت المساهمة في main عبر #2748](https://github.com/beenuar/AiSOC/pull/2748)
 **تم الدمج**
@@ -78,7 +78,10 @@
 
 كان موصل سجل تدقيق Cloudflare يقرأ صفحة واحدة بحد `per_page=100` ويتوقف، فيفقد بصمت كل إدخال بعد أول 100 في كل دورة استطلاع. أثبتُّ المشكلة باختبار فاشل أولاً (رجعت 100 من 237)، ثم تابعت الصفحات حتى نهاية النافذة؛ حمل المشرف الإصلاح إلى main مع بقاء اسمي على المساهمة.
 
+### [AiSOC — إصلاح تصفح موصل Netskope](https://github.com/beenuar/AiSOC/pull/2777)
+**تم الدمج**
 
+كان موصل تنبيهات Netskope يقرأ صفحة واحدة بحد `limit=200` ولا يتابع إزاحة `offset` أبداً، فيفقد بصمت كل تنبيه بعد أول 200 في كل دورة استطلاع. أثبتُّ المشكلة باختبار فاشل أولاً (رجعت 200 من 437)، ثم تابعت الإزاحة حتى نهاية النافذة؛ دمج المشرف الإصلاح في main.
 
 ---
 
